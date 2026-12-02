@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/profile-banner.svg" alt="solaami — Backend Developer, Python and Django" width="100%" />
+
 # Backend Developer · Python & Django
 
 **Building reliable APIs, maintainable systems, and clean backend architectures.**
@@ -40,6 +42,8 @@ My current focus is on API architecture, authentication and authorization, autom
 ## Projects & activity
 
 Explore my [public repositories](https://github.com/solaami?tab=repositories) and [GitHub activity](https://github.com/solaami).
+
+Most of my current project work is private. This profile highlights my engineering focus without exposing internal project details.
 
 <div align="center">
 
