@@ -1,52 +1,42 @@
 <div align="center">
 
-<img src="assets/profile-banner.svg" alt="solaami — Backend Developer, Python and Django" width="100%" />
-
-# Backend Developer · Python & Django
-
-**Building reliable APIs, maintainable systems, and clean backend architectures.**
-
-**Python · Django · REST APIs · Docker**
+<img src="assets/v2-hero.svg" width="100%" alt="solaami — Backend Developer | Python, Django, REST API" />
 
 </div>
 
----
-
 ## About me
 
-I'm a backend-focused developer working with Python, Django and Django REST Framework. I enjoy designing structured APIs, simplifying complex business logic and building software that is easier to maintain, test and deploy.
+Backend-focused developer building maintainable web services and structured APIs with Python and Django. Interested in clean architecture, reliable business logic, and secure authentication.
 
-My current focus is on API architecture, authentication and authorization, automated testing, and containerized development.
+## Tech stack
 
-## Technology stack
+<img src="assets/v2-tech.svg" width="100%" alt="Python, Django, PostgreSQL, Redis, Docker, Linux, Git and GitHub Actions" />
 
-<img src="assets/technology-stack.svg" alt="Python, SQL, Django, Django REST Framework, PostgreSQL, SQL Server, Redis, Celery, Docker, Linux, Nginx, GitHub Actions, pytest, OpenAPI, JWT, Git" width="100%" />
-
+**Also working with:** Django REST Framework · SQL Server · Celery · Nginx · pytest · OpenAPI · JWT
 
 ## Engineering focus
 
-- RESTful API design and modular backend architecture
+<img src="assets/v2-focus.svg" width="100%" alt="API design, security, testing and infrastructure" />
+
+## Current work
+
+- Modular backend architecture and REST API development
 - Authentication, authorization and session management
-- Database modeling and application-level business logic
-- Automated testing, code quality and CI/CD
-- Docker-based development and Linux deployment
+- Database modeling and workflow-driven applications
+- Automated testing and containerized deployment
 
-## Projects & activity
+## GitHub activity
 
-Explore my [public repositories](https://github.com/solaami?tab=repositories) and [GitHub activity](https://github.com/solaami).
+[View repositories](https://github.com/solaami?tab=repositories) · [View contributions](https://github.com/solaami#contribution-activity)
 
-Most of my current project work is private. This profile highlights my engineering focus without exposing internal project details.
-
-For up-to-date activity, see the native GitHub [contribution calendar and activity overview](https://github.com/solaami#contribution-activity).
-
-GitHub's own activity display is used instead of third-party statistics images.
+Most current project work is private. No internal project details are published here.
 
 ---
 
 <div align="center">
 
-*Clean code. Clear architecture. Continuous learning.*
-
-[GitHub · @solaami](https://github.com/solaami)
+**Clean code. Clear architecture. Continuous learning.**
 
 </div>
+
+<sub>Technology brand icons sourced from [Simple Icons](https://github.com/simple-icons/simple-icons). All artwork is stored in this repository.</sub>
